@@ -1,0 +1,31 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "Production-ready REST API with POST /bfhl and GET /health endpoints",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "rest-api",
+    "express",
+    "nodejs",
+    "gemini-ai",
+    "bfhl"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0"
+  }
+}
